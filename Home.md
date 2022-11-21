@@ -19,7 +19,7 @@ Documentation of the frontend routes to display to the user.
 
 Documentation of the API routes to access data.
 ***
-[DATABASE SCHEMA]()
+[DATABASE SCHEMA](https://github.com/Allendpham/aA-clawdragonfood/wiki/Database-Schema)
 
 SQLite3 database schema.
 
