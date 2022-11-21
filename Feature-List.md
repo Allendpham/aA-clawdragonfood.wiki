@@ -33,7 +33,7 @@
 
 * Users can search for product listing
 
-** 8. QUESTIONS - BONUS
+## 8. QUESTIONS - BONUS
 
 * Users can create questions for product listings
 * Users can update and delete their questions
