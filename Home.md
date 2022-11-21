@@ -38,5 +38,9 @@ Documentation of the user stories of this application
 
 Pseudo code that illustrates the state of the Redux store for the two features that will be implemented. 
 
+***
+[WIREFRAMES]()
+
+Example images specifying the the structure of the user display.
 
 
