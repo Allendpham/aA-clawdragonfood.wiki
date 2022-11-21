@@ -29,6 +29,6 @@
 * Users can update and delete their questions
 * Users can respond to others' questions about product listings
 
-## 7. Search Bar
+## 7. Search Bar - BONUS
 
 * Users can search for product listing
