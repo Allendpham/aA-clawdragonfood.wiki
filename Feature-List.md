@@ -32,7 +32,7 @@
 ## 7. USER PROFILE - BONUS
 
 * Users can create an account along with a profile page
-* Users can update information on their user profile
+* Users can update addresses and payment information on their user profile
 * Users are able to delete their account
 
 ## 8. SEARCH BAR - BONUS
