@@ -23,7 +23,7 @@
 * Users can create and display food recipes that include one of the product listings
 * Users can update and delete the recipe
 
-## 6. QUESTIONS - BONUS
+## 6. QUESTIONS - CORE
 
 * Users can create questions for product listings
 * Users can update and delete their questions
