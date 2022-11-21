@@ -1,9 +1,9 @@
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. New account creation, log in, log out, and guest/demo login - NECESSITY
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 
-## 2. Product Listings
+## 2. Product Listings - NECESSITY
 
 * Users can view product listings
 * Products are sorted by category: All Noodles, Soup Bowls, Ramen Cups, Refrigerated Meals
