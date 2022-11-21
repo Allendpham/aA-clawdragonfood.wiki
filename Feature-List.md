@@ -8,22 +8,22 @@
 * Users can view product listings
 * Products are sorted by category: All Noodles, Soup Bowls, Ramen Cups, Refrigerated Meals
 
-## 3. Cart
+## 3. Cart - MVP
 
 * Users can add and remove products to/from a cart
 * Users can checkout the cart
 * Users can view their order history in an account page
 
-## 4. Reviews
+## 4. Reviews - MVP
 
 * Users can create, edit and delete reviews for product listings to be viewed publicly
 
-## 5. Recipes
+## 5. Recipes - CORE
 
 * Users can create and display food recipes that include one of the product listings
 * Users can update and delete the recipe
 
-## 6. Questions
+## 6. Questions - CORE
 
 * Users can create questions for product listings
 * Users can update and delete their questions
