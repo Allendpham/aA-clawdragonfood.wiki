@@ -1,0 +1,42 @@
+# Claw Dragon Food
+![image]()
+
+
+***
+### A Snap Dragon Food clone
+
+Claw Dragon Food is a full stack application that is inspired by [Snap Dragon Food](https://snapdragonfood.com/). It can be used explore and (psuedo) purchase the slurpable favorites 
+such as Pho, Curry, Ramen, and much more! Explore the live link here [live link]()!
+
+***
+
+[FRONTEND ROUTES]()
+
+Documentation of the frontend routes to display to the user.
+***
+
+[BACKEND ROUTES]()
+
+Documentation of the API routes to access data.
+***
+[DATABASE SCHEMA]()
+
+SQLite3 database schema.
+
+***
+[FEATURE LIST]()
+
+List of the functional features of the app. 
+
+***
+[USER STORIES]()
+
+Documentation of the user stories of this application
+
+***
+[REDUX STORE SHAPE]()
+
+Pseudo code that illustrates the state of the Redux store for the two features that will be implemented. 
+
+
+
