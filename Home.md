@@ -24,7 +24,7 @@ Documentation of the API routes to access data.
 SQLite3 database schema.
 
 ***
-[FEATURE LIST]()
+[FEATURE LIST](https://github.com/Allendpham/aA-clawdragonfood/wiki/Feature-List)
 
 List of the functional features of the app. 
 
