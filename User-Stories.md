@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying favorite products.
       * So that I can easily log out to keep my information secure.
 
-## Carts
+## Carts - MVP
 
 ### Create a Cart
 * As a logged in user, I want to be able to create a cart with items.
