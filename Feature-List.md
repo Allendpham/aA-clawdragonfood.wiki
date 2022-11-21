@@ -23,18 +23,18 @@
 * Users can create and display food recipes that include one of the product listings
 * Users can update and delete the recipe
 
-## 6. USER PROFILE - CORE
+## 6. QUESTIONS - BONUS
+
+* Users can create questions for product listings
+* Users can update and delete their questions
+* Users can respond to others' questions about product listings
+
+## 7. USER PROFILE - BONUS
 
 * Users can create an account along with a profile page
 * Users can update information on their user profile
 * Users are able to delete their account
 
-## 7. SEARCH BAR - BONUS
+## 8. SEARCH BAR - BONUS
 
 * Users can search for product listing
-
-## 8. QUESTIONS - BONUS
-
-* Users can create questions for product listings
-* Users can update and delete their questions
-* Users can respond to others' questions about product listings
