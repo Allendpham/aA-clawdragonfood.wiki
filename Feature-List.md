@@ -23,6 +23,12 @@
 * Users can create and display food recipes that include one of the product listings
 * Users can update and delete the recipe
 
-## 6. Search Bar
+## 6. Questions
+
+* Users can create questions for product listings
+* Users can update and delete their questions
+* Users can respond to others' questions about product listings
+
+## 7. Search Bar
 
 * Users can search for product listing
