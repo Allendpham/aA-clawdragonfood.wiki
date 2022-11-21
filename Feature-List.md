@@ -20,5 +20,5 @@
 
 ## 5. Recipes
 
-* Users can view food recipes that include product listings
-* Users can then add the related product listings to their cart
+* Users can create and display food recipes that include one of the product listings
+* Users can update and delete the recipe
