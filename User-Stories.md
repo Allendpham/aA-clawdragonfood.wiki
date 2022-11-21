@@ -63,3 +63,29 @@
   * When i'm on the /cart page:
      * I can click "Remove" to delete that cart item from my cart.
        * So that when I realize I do not have enough money, I can easily remove an item. 
+
+## Reviews - MVP
+
+### Create a Review
+* As a logged in user, I want to be able to create a review on a product listing.
+  * When I'm on any given /products/:productId page:
+     * I can write and submit a new review.
+        * So that I can share my thoughts with all customers and company. 
+
+### Viewing a Review
+* As a logged in user or logged out user, I want to be able to view a product's reviews.
+  * When I'm on the /products/:productId page:
+     * I can view the products reviews from myself and other users.
+       * So that I can read and think about the items I am about to purchase.
+
+### Update A Review
+* As a logged in user, I want to be able to edit my review.
+  * When I'm on the /products/:productId page:
+     * I can click an Edit button associated with my review.
+        * So that I can fix any errors I made when creating the review.
+
+### Delete A Review
+* As a logged in user, I want to be able to delete my review by clicking a delete button associated with each review
+  * When I'm on the /products/:productId page:
+     * I can click "Delete" to delete that review.
+       * So that when I realize I shouldn't have posted my review publicly, I can easily remove it.
