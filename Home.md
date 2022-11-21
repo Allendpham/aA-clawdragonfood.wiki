@@ -29,7 +29,7 @@ SQLite3 database schema.
 List of the functional features of the app. 
 
 ***
-[USER STORIES]()
+[USER STORIES](https://github.com/Allendpham/aA-clawdragonfood/wiki/User-Stories)
 
 Documentation of the user stories of this application
 
