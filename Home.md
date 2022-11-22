@@ -39,7 +39,7 @@ Documentation of the user stories of this application
 Pseudo code that illustrates the state of the Redux store for the two features that will be implemented. 
 
 ***
-[WIREFRAMES]()
+[WIREFRAMES](https://github.com/Allendpham/aA-clawdragonfood/wiki/Wireframes)
 
 Example images specifying the the structure of the user display.
 
