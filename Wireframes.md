@@ -12,6 +12,9 @@
 ### Product Detail Page
 ![image](https://i.imgur.com/oPo2XMW.png)
 
+### Create Review Form
+![image](https://i.imgur.com/avPpJok.png)
+
 ### Cart Page
 ![image](https://i.imgur.com/8VQ6o2R.png)
 
@@ -23,6 +26,3 @@
 
 ### Create Address Form 
 ![image](https://i.imgur.com/94LuJha.png)
-
-### Create Review Form
-![image](https://i.imgur.com/avPpJok.png)
