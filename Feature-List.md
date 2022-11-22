@@ -8,7 +8,7 @@
 * Users can view product listings
 * Products are sorted by category: All Noodles, Soup Bowls, Ramen Cups, Refrigerated Meals
 
-## 3. Cart - MVP
+## 3. Cart/Orders - MVP
 
 * Users can add and remove products to/from a cart
 * Users can checkout the cart
