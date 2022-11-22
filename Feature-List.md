@@ -18,10 +18,10 @@
 
 * Users can create, edit and delete reviews for product listings to be viewed publicly
 
-## 5. Recipes - CORE
+## 5. User Addresses - CORE
 
-* Users can create and display food recipes that include one of the product listings
-* Users can update and delete the recipe
+* Users can create and view all delivery addresses
+* Users can update and delete delivery addresses
 
 ## 6. QUESTIONS - CORE
 
@@ -29,12 +29,6 @@
 * Users can update and delete their questions
 * Users can respond to others' questions about product listings
 
-## 7. USER PROFILE - BONUS
-
-* Users can create an account along with a profile page
-* Users can update addresses and payment information on their user profile
-* Users are able to delete their account
-
-## 8. SEARCH BAR - BONUS
+## 7. SEARCH BAR - BONUS
 
 * Users can search for product listing
