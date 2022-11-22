@@ -32,3 +32,7 @@
 ## 7. SEARCH BAR - BONUS
 
 * Users can search for product listing
+
+## 8. RECIPES - BONUS
+
+* Users can view recipes that include product listings
