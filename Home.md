@@ -1,12 +1,12 @@
 # Claw Dragon Food
-![image]()
+![image](https://i.imgur.com/mPUOAfG.png)
 
 
 ***
 ### A Snap Dragon Food clone
 
 Claw Dragon Food is a full stack application that is inspired by [Snap Dragon Food](https://snapdragonfood.com/). It can be used explore and (psuedo) purchase the slurpable favorites 
-such as Pho, Curry, Ramen, and much more! Explore the live link here [live link]()!
+such as Pho, Curry, Ramen, and much more! Explore the live link here [live link](https://aa-clawdragonfood.onrender.com/)!
 
 ***
 
